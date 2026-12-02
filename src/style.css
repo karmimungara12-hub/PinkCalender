@@ -1,0 +1,318 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  overflow-x: hidden;
+  overflow-y: auto;
+  font-family: Arial, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+
+/* Login and Registration Page */
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #fff0f5, #ffe0eb);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(199, 68, 120, 0.15);
+  box-sizing: border-box;
+}
+
+.auth-card .brand-icon {
+  text-align: center;
+  font-size: 42px;
+  color: #c74478;
+}
+
+.auth-card h1 {
+  text-align: center;
+  color: #c74478;
+  margin: 10px 0 5px;
+}
+
+.auth-card > p {
+  text-align: center;
+  color: #888;
+  margin-bottom: 25px;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.auth-card label {
+  color: #555;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e8cbd7;
+  border-radius: 9px;
+  outline: none;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.auth-card input:focus {
+  border-color: #c74478;
+  box-shadow: 0 0 5px rgba(199, 68, 120, 0.2);
+}
+
+.auth-card .primary-button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 13px;
+  background: #c74478;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.auth-card .primary-button:hover {
+  background: #ad3265;
+}
+
+.auth-card .auth-switch {
+  margin-top: 22px;
+  color: #666;
+  text-align: center;
+}
+
+.auth-card .auth-switch-link {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-top: 10px;
+  color: #c74478;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: block;
+  text-align: center;
+  width: 100%;
+}
+
+.auth-card .auth-switch-link:hover {
+  text-decoration: underline;
+}
+
+.auth-switch button {
+  background: none;
+  border: none;
+  color: #c74478;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 5px;
+}
+
+.password-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.password-field input {
+  flex: 1;
+  min-width: 0;
+}
+
+.password-toggle {
+  background: #fff0f3;
+  color: #c74478;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.password-toggle:hover {
+  background: #fbdce6;
+}
+
+.profile-area {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logout-button {
+  background: #fff0f3;
+  color: #c74478;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.logout-button:hover {
+  background: #fbdce6;
+}
+
+/* Admin Dashboard Stats Cards */
+.stats-grid .stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 25px;
+  gap: 10px;
+}
+
+.stat-card .stat-icon {
+  width: 48px;
+  height: 48px;
+  background: #fff0f5;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.stats-grid .stat-card p {
+  font-size: 15px;
+  margin: 0;
+}
+
+.admin-dashboard .stats-grid .stat-card h3 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #c74478;
+  margin: 0;
+}
+
+/* Registered Users Table Spacing */
+.settings-card table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.settings-card th,
+.settings-card td {
+  padding: 14px 28px;
+  text-align: left;
+}
+
+.settings-card th:nth-child(1),
+.settings-card td:nth-child(1) {
+  width: 25%;
+}
+
+.settings-card th:nth-child(2),
+.settings-card td:nth-child(2) {
+  width: 35%;
+}
+
+.settings-card th:nth-child(3),
+.settings-card td:nth-child(3) {
+  width: 40%;
+}
+
+/* Admin Dashboard Only */
+.admin-dashboard .stats-grid .stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 25px;
+  gap: 10px;
+}
+
+.admin-dashboard .stat-card .stat-icon {
+  width: 48px;
+  height: 48px;
+  background: #fff0f5;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.admin-dashboard .stats-grid .stat-card p {
+  font-size: 15px;
+  margin: 0;
+}
+
+.admin-dashboard .stats-grid .stat-card h3 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #c74478;
+  margin: 0;
+}
+
+.admin-dashboard .settings-card table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.admin-dashboard .settings-card th,
+.admin-dashboard .settings-card td {
+  padding: 14px 28px;
+  text-align: left;
+}
+
+.admin-dashboard .settings-card th:nth-child(1),
+.admin-dashboard .settings-card td:nth-child(1) {
+  width: 25%;
+}
+
+.admin-dashboard .settings-card th:nth-child(2),
+.admin-dashboard .settings-card td:nth-child(2) {
+  width: 35%;
+}
+
+.admin-dashboard .settings-card th:nth-child(3),
+.admin-dashboard .settings-card td:nth-child(3) {
+  width: 40%;
+}
+
+/* Dashboard Heading Heart Size */
+.welcome-card h1 span {
+  font-size: 1.1em;
+  display: inline-block;
+  vertical-align: middle;
+}
