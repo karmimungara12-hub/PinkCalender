@@ -4,7 +4,7 @@ import Calendar from "react-calendar";
 import "react-calendar/dist/Calendar.css";
 import "./App.css";
 import "./style.css";
-const API_URL = "http://localhost:5001/api";
+const API_URL = "https://pinkcalender.onrender.com/api";
 
 // Date helpers
 const today = () => {
